@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">▦</div>
+      <div><h1>QR Code Generator</h1><p>Generate and download QR codes instantly</p></div>
+    </header>
+    <section class="workspace">
+      <div class="panel input-panel">
+        <span class="eyebrow">YOUR CONTENT</span>
+        <h2>Create your QR code</h2>
+        <label for="qr-input">Text or URL</label>
+        <textarea id="qr-input" placeholder="Enter a website URL, message, or any text..."></textarea>
+        <div class="actions">
+          <button id="generate-btn" class="primary">Generate QR Code</button>
+          <button id="clear-btn" class="secondary">Clear</button>
+        </div>
+        <p id="status" role="status">Enter your content to get started.</p>
+      </div>
+      <div class="panel qr-panel">
+        <span class="eyebrow">GENERATED QR CODE</span>
+        <div class="qr-frame"><img id="qr-image" alt="Generated QR code" hidden><div id="placeholder">▦<small>Your QR code will appear here</small></div></div>
+        <a id="download-btn" class="download disabled" href="#" download="my-qr-code.png" aria-disabled="true">Download PNG</a>
+      </div>
+    </section>
+    <footer>Frontend + Python Flask Backend</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
